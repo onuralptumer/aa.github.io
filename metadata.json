@@ -1,0 +1,5 @@
+{
+  "name": "Personal Investment Tracker",
+  "description": "A simple app to track your personal investments with currency conversion and data export/import.",
+  "requestFramePermissions": []
+}
